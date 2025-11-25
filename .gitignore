@@ -1,0 +1,50 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+
+# Environment variables
+*.env
+key.env
+
+# Audio temp files
+*.mp3
+*.wav
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+# Logs
+*.log
+# OS generated files
+.DS_Store
+Thumbs.db
+# Coverage reports
+htmlcov/
+.coverage
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+.eggs/
+# Unit test / coverage reports
+.tox/
+.nox/
+.coverage.*
+.cache
+
+# Additional ignores
+.vscode/
+*.code-workspace
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.coverage
+*.log

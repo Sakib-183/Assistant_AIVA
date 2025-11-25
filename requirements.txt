@@ -1,0 +1,12 @@
+speechrecognition
+pyttsx3
+pywhatkit
+pywin32
+pywinauto
+AppOpener
+difflib
+pygame
+gTTS
+python-dotenv
+google-generativeai
+pyjokes
